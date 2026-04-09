@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Happy Birthday ❤️</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            font-family: Arial;
+            background: linear-gradient(135deg, #ff758c, #ff7eb3);
+            color: white;
+            overflow: hidden;
+        }
+
+        h1 {
+            font-size: 60px;
+            margin-top: 120px;
+            animation: glow 2s infinite alternate;
+        }
+
+        p {
+            font-size: 28px;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px white; }
+            to { text-shadow: 0 0 30px yellow; }
+        }
+
+        .heart {
+            position: absolute;
+            color: pink;
+            font-size: 20px;
+            animation: float 5s linear infinite;
+        }
+
+        @keyframes float {
+            from { transform: translateY(100vh); }
+            to { transform: translateY(-10vh); }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>🎉 Happy Birthday My Love ❤️ 🎉</h1>
+    <p>Priyanka 💖</p>
+    <p>You make my life beautiful 😘</p>
+
+    <script>
+        function createHeart() {
+            const heart = document.createElement("div");
+            heart.classList.add("heart");
+            heart.innerHTML = "❤️";
+            heart.style.left = Math.random() * 100 + "vw";
+            heart.style.fontSize = Math.random() * 20 + 10 + "px";
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 5000);
+        }
+
+        setInterval(createHeart, 300);
+    </script>
+
+</body>
+</html>
